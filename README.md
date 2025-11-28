@@ -1,4 +1,4 @@
-# python2project
+
 ## python2project
 # Weather & AI Assistant Telegram Bot
 # Description
